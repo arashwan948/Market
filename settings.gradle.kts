@@ -19,5 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Market"
+rootProject.name = "Application"
 include(":app")
+ 
